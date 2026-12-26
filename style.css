@@ -1,0 +1,9 @@
+body{
+    background: url("./imgs/Rectangle4.png") center / cover no-repeat;
+}
+
+.login{
+    display: flex;
+    flex-direction: column;
+    
+}
