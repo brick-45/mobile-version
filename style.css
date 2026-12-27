@@ -1,9 +1,52 @@
 body{
     background: url("./imgs/Rectangle4.png") center / cover no-repeat;
+    font-family: 'Poppins', sans-serif;
 }
 
 .login{
     display: flex;
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    margin-top: 95px;
+}
+
+.logo{
+    width: 128px;
+}
+
+.login_form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login_form input{
+    background-color: rgba(0, 0, 0, 0);
+    height: 35px;
+    width: 280px;
+    padding: 0px;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.login_form button{
+    height: 50px;
+    width: 280px;
+    border-radius: 20px;
+    border: none;
+    font-size: 18px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.login_button{
+    background: linear-gradient(90deg, #FFC727, #9E40BA);
+    color: #fff;
     
+}
+
+.register_button{
+    color: rgba(74, 86, 226, 1);
 }
