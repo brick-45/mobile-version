@@ -50,3 +50,40 @@ body{
 .register_button{
     color: rgba(74, 86, 226, 1);
 }
+
+
+.register{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    margin-top: 95px;
+    padding-bottom: 50px;
+}
+
+.resister_form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.resister_form input{
+    background-color: rgba(0, 0, 0, 0);
+    height: 35px;
+    width: 280px;
+    padding: 0px;
+    border: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+    color: rgba(255, 255, 255, 0.4);
+    
+}
+
+.resister_form button{
+    height: 50px;
+    width: 280px;
+    border-radius: 20px;
+    border: none;
+    font-size: 18px;
+    font-family: 'Poppins', sans-serif;
+}
